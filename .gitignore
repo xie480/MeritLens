@@ -1,4 +1,6 @@
 .codex/
+.project-context/
+/doc/
 .venv/
 venv/
 __pycache__/
