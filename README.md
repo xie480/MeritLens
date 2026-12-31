@@ -176,3 +176,7 @@ python -B -X utf8 -m unittest discover -s tests -v
 ```
 
 本机独立验收 3/3 项静态契约测试通过，检查入口、核心规则和样例隔离；另有[合成场景](tests/synthetic/cases.md)及真实公开研究示例。静态测试通过不代表实际联网渠道、模型行为或真实画像持久化已经验收。
+
+## 开源许可
+
+本仓库中 Yilena 拥有相应权利的原创代码及文档采用 [MIT License](LICENSE)。第三方素材、依赖、模型、商标及外部资料继续受其各自条款约束，详细范围见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

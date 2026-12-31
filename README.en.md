@@ -176,3 +176,7 @@ python -B -X utf8 -m unittest discover -s tests -v
 ```
 
 Independent local verification passed 3/3 static contract tests covering routing, core rules and sample isolation. [Synthetic cases](tests/synthetic/cases.md) and a public research example are also included. Static checks do not validate live access, model behavior or real profile persistence.
+
+## License
+
+Original source code and documentation for which Yilena holds the applicable rights are licensed under the [MIT License](LICENSE). Third-party assets, dependencies, models, trademarks, and external resources remain subject to their own terms. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the scope.
